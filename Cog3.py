@@ -1,0 +1,13 @@
+a=int(input())
+b=int(input())
+c=int(input())
+d=int(input())
+'''print(a,'-',chr(a))
+print(b,'-',chr(b))
+print(c,'-',chr(c))
+print(d,'-',chr(d))
+'''
+print("{}-{}".format(a,chr(a)))
+print("{}-{}".format(b,chr(b)))
+print("{}-{}".format(c,chr(c)))
+print("{}-{}".format(d,chr(d)))

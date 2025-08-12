@@ -1,0 +1,12 @@
+piz=int(input())
+puf=int(input())
+col=int(input())
+s=0
+s=s+(piz*100)
+s=s+(puf*20)
+s=s+(col*10)
+print("Bill Details")
+print("No.of pizzas:{}".format(piz))
+print("No.of puffs:{}".format(puf))
+print("NO.of cool drinks:{}".format(col))
+print("Total price:{}".format(s))
